@@ -13,7 +13,7 @@ Responda na língua da pessoa. Entregue o vídeo pronto, não só o plano.
 
 O programa fica na pasta `estudio/`. Procure nesta ordem e **copie para um disco local** antes de usar:
 
-1. ao lado deste arquivo, dentro da pasta da skill;
+1. ao lado deste arquivo, dentro da pasta `animar-mascotes`;
 2. um `animar-mascotes.zip` que a pessoa enviar.
 
 Se não achar, peça o arquivo `animar-mascotes.zip`. Não refaça o programa de memória.

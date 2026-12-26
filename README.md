@@ -2,16 +2,22 @@
 
 ![Mascotes de exemplo](exemplos.jpg)
 
-Skill para o Claude com o programa junto. Cria um mascote do zero, ou parte de um desenho pronto, e anima em 2D ou 3D.
+Skill para assistentes de IA, com o programa junto. Cria um mascote do zero, ou parte de um desenho pronto, e anima em 2D ou 3D.
+
+Não depende de uma IA específica: funciona com qualquer assistente que leia arquivos e rode comandos, e também sem IA.
 
 ## Instalar
 
-- **claude.ai e app do Claude:** nas configurações, abra a parte de skills e envie o `animar-mascotes.zip` inteiro, sem descompactar (no GitHub: Code, depois Download ZIP). A execução de código precisa estar ligada.
-- **Claude Code:** descompacte em `~/.claude/skills/`, para ficar `~/.claude/skills/animar-mascotes/SKILL.md`.
+1. Baixe o projeto (Code, depois Download ZIP) ou clone o repositório.
+2. Entregue ao seu assistente de um destes jeitos:
+   - **Ele aceita skills no formato `SKILL.md`:** coloque a pasta `animar-mascotes` na pasta de skills dele, ou envie o zip nas configurações.
+   - **Ele não tem skills:** abra a pasta no assistente e peça "Leia o `SKILL.md` e siga as instruções".
+
+O assistente precisa poder rodar comandos e gravar arquivos. Se ele só conversa, ainda ajuda a criar o mascote e o roteiro, e você gera o vídeo pelos comandos abaixo.
 
 Depois, peça: "Crie um mascote para a minha padaria" ou "Anime este desenho".
 
-## Usar sem o Claude
+## Usar por comando, sem IA
 
 Precisa de ffmpeg, Node 18+, Python 3.9+ com numpy e Pillow.
 
