@@ -1,0 +1,13 @@
+{ "modo": "2d", "formato": "vertical", "maximo": 30,
+  "marca": { "destaque": "#ffd43b", "escuro": "#1d3b2a", "claro": "#ffffff" },
+  "cenario": { "tipo": "jardim", "cores": { "fundo": "#a5d8ff", "chao": "#8ce99a", "destaque": "#fff3bf" } },
+  "elenco": { "pipo": { "mascote": "pipo", "entrada": "esquerda", "tom": 380 } },
+  "falas": [
+    { "diz": "Oi! Eu sou o Pipo!", "titulo": ["Oi! Eu sou", "o Pipo!"], "destaque": [1], "humor": "alegre", "acao": "acenar" },
+    { "diz": "Ontem eu era só um rabisco.", "tela": "Ontem eu era só *um rabisco*.", "humor": "intimo" },
+    { "diz": "Hoje eu pulo!", "tela": "Hoje eu *pulo!*", "humor": "alegre", "acao": "pular" },
+    { "diz": "E danço!", "tela": "E *danço!*", "humor": "rindo", "acao": "dancar" },
+    { "diz": "Espera. Quem tá me mexendo?", "tela": "Espera. *Quem tá me mexendo?*", "humor": "desconfiado" },
+    { "diz": "E o seu desenho, quando acorda?", "humor": "alegre", "fecho": true } ],
+  "fecho": { "titulo": ["E o seu desenho,", "quando acorda?"], "destaque": [1] },
+  "som": { "trilha": "leve" } }

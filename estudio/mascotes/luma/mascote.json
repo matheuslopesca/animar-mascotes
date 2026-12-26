@@ -1,0 +1,6 @@
+{ "nome": "Luma", "frase": "Uma gatinha noturna, calma e irônica", "tipo": "montado",
+  "cores": { "corpo": "#8b7cf6", "detalhe": "#ffd166", "traco": "#241a4d", "iris": "#ffd166" },
+  "corpo": { "forma": "ovo", "largura": 1.02, "altura": 0.92, "barriga": true, "desenho": "listras" },
+  "olhos": { "tipo": "redondo", "tamanho": 0.28, "distancia": 0.38, "altura": 0.14, "cilios": true },
+  "boca": { "tipo": "focinho", "y": -0.22 }, "bracos": { "tipo": "tubo", "tamanho": 0.5 }, "pernas": { "tipo": "pes" },
+  "topo": ["orelhas-gato"], "rabo": "gato", "acessorios": ["laco"] }

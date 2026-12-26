@@ -1,0 +1,11 @@
+{ "modo": "2d", "formato": "quadrado", "maximo": 20,
+  "marca": { "destaque": "#ffd43b", "escuro": "#4a3226", "claro": "#ffffff" },
+  "cenario": { "tipo": "raios", "cores": { "fundo": "#5bc0be", "chao": "#3a8f8d", "destaque": "#ffffff" } },
+  "elenco": { "rex": { "mascote": "rex", "tom": 230 } },
+  "falas": [
+    { "diz": "Eu era um desenho no papel.", "tela": "Eu era *um desenho no papel*.", "humor": "normal" },
+    { "diz": "Aí alguém me recortou!", "tela": "Aí alguém *me recortou!*", "humor": "espanto" },
+    { "diz": "Agora eu danço.", "tela": "Agora eu *danço*.", "humor": "alegre", "acao": "dancar" },
+    { "diz": "Oi, tchau!", "humor": "rindo", "acao": "acenar", "fecho": true } ],
+  "fecho": { "titulo": ["Do papel", "para a tela"], "destaque": [1] },
+  "som": { "trilha": "animada" } }

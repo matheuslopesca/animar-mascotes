@@ -1,0 +1,16 @@
+{ "modo": "3d", "formato": "vertical", "maximo": 35,
+  "marca": { "destaque": "#ffd166", "escuro": "#241a4d", "claro": "#ffffff" },
+  "cenario": { "tipo": "quarto", "cores": { "fundo": "#5b4db8", "chao": "#3d3191", "destaque": "#c9bfff" } },
+  "elenco": { "luma": { "mascote": "luma", "tom": 260 }, "tico": { "mascote": "tico", "entrada": "cima", "entra": 1.9, "tom": 470, "escala": 0.85 } },
+  "falas": [
+    { "quem": "luma", "diz": "Que paz.", "balao": ["Que paz."], "humor": "convencido", "t": 0.4 },
+    { "quem": "tico", "diz": "Cheguei!", "titulo": ["CHEGUEI!"], "destaque": [0], "humor": "alegre", "reacao": { "luma": "espanto" }, "acao": "pular", "t": 2.5 },
+    { "quem": "luma", "diz": "São três da manhã.", "balao": ["São três", "da manhã."], "humor": "desconfiado" },
+    { "quem": "tico", "diz": "Eu tive uma ideia!", "balao": ["Eu tive", "uma ideia!"], "humor": "espanto" },
+    { "quem": "luma", "diz": "Conta amanhã.", "balao": ["Conta amanhã."], "humor": "sono" },
+    { "quem": "tico", "diz": "Mas eu vou esquecer...", "balao": ["Mas eu vou", "esquecer..."], "humor": "triste" },
+    { "quem": "luma", "diz": "Tá bom. Fala.", "balao": ["Tá bom. Fala."], "humor": "intimo" },
+    { "quem": "tico", "diz": "Esqueci.", "balao": ["Esqueci."], "humor": "medo" },
+    { "quem": "luma", "diz": "Anota a ideia!", "humor": "bravo", "fecho": true } ],
+  "fecho": { "titulo": ["Teve uma ideia?", "Anota."], "destaque": [1] },
+  "som": { "trilha": "calma" } }

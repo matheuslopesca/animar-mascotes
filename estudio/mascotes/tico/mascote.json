@@ -1,0 +1,5 @@
+{ "nome": "Tico", "frase": "Um passarinho apressado e falante", "tipo": "montado",
+  "cores": { "corpo": "#ff8fa3", "detalhe": "#ffb703", "traco": "#4a1530" },
+  "corpo": { "forma": "gota", "altura": 0.86, "largura": 1.05, "barriga": true },
+  "olhos": { "tipo": "ponto", "tamanho": 0.2, "distancia": 0.42, "altura": 0.12 },
+  "boca": { "tipo": "bico", "y": -0.06, "largura": 0.24 }, "bracos": { "tipo": "asa", "altura": 0.0 }, "pernas": { "tipo": "tubo", "tamanho": 0.3, "grosso": 0.07 }, "topo": ["topete"] }

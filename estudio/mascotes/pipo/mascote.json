@@ -1,0 +1,6 @@
+{ "nome": "Pipo", "frase": "Um broto curioso que cresce com você", "tipo": "montado",
+  "cores": { "corpo": "#7bc950", "detalhe": "#2f9e44", "traco": "#1d3b2a", "iris": "#6b3f1d", "pe": "#2f9e44" },
+  "corpo": { "forma": "pera", "barriga": true },
+  "olhos": { "tipo": "redondo", "tamanho": 0.26, "distancia": 0.33, "altura": 0.2 },
+  "boca": { "tipo": "sorriso", "y": -0.24, "largura": 0.28 },
+  "bracos": { "tipo": "tubo" }, "pernas": { "tipo": "tubo" }, "topo": ["broto"] }

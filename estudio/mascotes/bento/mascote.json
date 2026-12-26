@@ -1,0 +1,5 @@
+{ "nome": "Bento", "frase": "Um robô de um olho só, certinho demais", "tipo": "montado",
+  "cores": { "corpo": "#48cae4", "detalhe": "#ff6b35", "traco": "#0b3954", "pe": "#0b7fab", "membro": "#0b7fab", "iris": "#ff6b35" },
+  "corpo": { "forma": "quadrado" }, "bochechas": false,
+  "olhos": { "quantos": 1, "tamanho": 0.4, "altura": 0.2 }, "sobrancelhas": true,
+  "boca": { "tipo": "sorriso", "y": -0.34, "largura": 0.26 }, "bracos": { "tipo": "tubo", "grosso": 0.09, "mao": 0.2 }, "pernas": { "tipo": "tubo", "grosso": 0.1 }, "topo": ["antenas"] }
